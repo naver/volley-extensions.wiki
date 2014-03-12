@@ -32,4 +32,4 @@
  * Added AUIL caches, JacksonRequest, Jackson2Request and SimpleXmlRequest.
  * Added the sample application.
  * Added test cases for the library.
- * Initial release for personal use.
+ * Initial release for internal use.
