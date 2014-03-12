@@ -2,7 +2,7 @@
 ### 1.0.0
 * Uploaded into Maven Central.
 * Changed the head of groupId from com.nhncorp to com.navercorp.
-* Added improved DiskBasedCache which is a version of which has been fixed [the performance issue].(http://stackoverflow.com/questions/20916478/performance-issue-with-volleys-diskbasedcache).
+* Added improved DiskBasedCache which is a version of which has been fixed [the performance issue](http://stackoverflow.com/questions/20916478/performance-issue-with-volleys-diskbasedcache).
 * Added Amazon RSS feed sample and Github JSON API sample.
 * Removed old samples.
 * Made pom settings for multi maven project.
