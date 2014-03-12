@@ -17,7 +17,7 @@
 
 # v0.8
 ### 0.8-snapshot
- * Updated the version of robolectric to 2.2, and removed the @Ignore annotation in `JacksonRequestIntegrationTest`
+ * Updated the version of robolectric to 2.2, and removed @Ignore in `JacksonRequestIntegrationTest`
 
 # v0.7
 ### 0.7.13
