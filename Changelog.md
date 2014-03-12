@@ -13,9 +13,14 @@
 * Added instructions for gradle users into README.md
 * Added javadoc package and source
 * Added cobertura-maven-plugin instead of clover plugin
-* Updated the version of robolectric to 2.2
+
+# v0.8
+### v0.8-snapshot
+ * Updated the version of robolectric to 2.2
 
 # v0.7
 ### v0.7.13
- * Fixed the bug
+ * Fixed the bug where `SimpleXML` causes a NoClassDefFoundError exception because `XMLStreamException` doesn't exist in Android SDK
  * 
+### v0.7.12
+ * Depended on Robolectric 2.1.1 and Ignore tests of `JacksonRequestIntegrationTest` because some tests need Robolectric 2.2
