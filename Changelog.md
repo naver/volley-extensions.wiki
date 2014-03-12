@@ -24,7 +24,7 @@
  * Fixed the bug where `SimpleXML` causes a NoClassDefFoundError exception because `XMLStreamException` doesn't exist in Android SDK.
  
 ### 0.7.12
- * Depended on Robolectric 2.1.1, and ignore tests of `JacksonRequestIntegrationTest` because some tests need Robolectric 2.2.
+ * Depend on Robolectric 2.1.1, and ignore tests of `JacksonRequestIntegrationTest` because some tests need Robolectric 2.2.
  * Added README.md documentation.
  * Added deploy.sh for deploying artifacts into some temporary directory as a maven repository.
 
