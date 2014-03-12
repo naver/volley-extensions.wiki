@@ -13,6 +13,7 @@
 * Added instructions for gradle users into README.md
 * Added javadoc package and source
 * Added cobertura-maven-plugin instead of clover plugin
+* Removed deploy.sh
 
 # v0.8
 ### 0.8-snapshot
@@ -25,6 +26,7 @@
 ### 0.7.12
  * Depended on Robolectric 2.1.1, and ignore tests of `JacksonRequestIntegrationTest` because some tests need Robolectric 2.2
  * Added README.md documentation
+ * Added deploy.sh for deploying artifacts into some temporary directory as a maven repository.
 
 ### 0.7.11
  * Added AUIL caches, JacksonRequest, Jackson2Request and SimpleXmlRequest
