@@ -6,7 +6,7 @@
 * Added findbugs plugin into pom.xml.
 * Added 'custom views' section and 'Zoomable NetworkImageViews' section into readme.md
 * Added a comment that warns to use UniversalDiscCache directly.
-* Changed top layout from RelativeLayout to LinearLayout in activity_main.xml of sample-demos app
+* Changed the top layout from RelativeLayout to LinearLayout in activity_main.xml of sample-demos app
 
 ### 1.0.0
 * Uploaded into Maven Central.
