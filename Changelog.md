@@ -1,6 +1,6 @@
 # v1.0
 ### 1.1.0
-* Added zoom related classes_(ZoomableNetworkImageView, ZoomInfo, ZoomableComponent, Zoomable,Restorable, and ...)_.
+* Added zoom related classes _(ZoomableNetworkImageView, ZoomInfo, ZoomableComponent, Zoomable,Restorable, and ...)_.
 * Added MultiLevelSingleTapZoomNetworkImageView, and TwoLevelDoubleTapZoomNetworkImageView.
 * Added examples of zoom views.
 * Added findbugs plugin into pom.xml.
