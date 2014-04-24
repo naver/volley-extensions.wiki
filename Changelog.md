@@ -1,4 +1,13 @@
 # v1.0
+### 1.1.0
+* Added zoom related classes_(ZoomableNetworkImageView, ZoomInfo, ZoomableComponent, Zoomable,Restorable, and ...)_.
+* Added MultiLevelSingleTapZoomNetworkImageView, and TwoLevelDoubleTapZoomNetworkImageView.
+* Added examples of zoom views.
+* Added findbugs plugin into pom.xml.
+* Added 'custom views' section and 'Zoomable NetworkImageViews' section into readme.md
+* Added a comment that warns to use UniversalDiscCache directly.
+* Changed top layout from RelativeLayout to LinearLayout in activity_main.xml of sample-demos app
+
 ### 1.0.0
 * Uploaded into Maven Central.
 * Changed the head of groupId from com.nhncorp to com.navercorp.
