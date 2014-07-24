@@ -1,4 +1,9 @@
 # v1.0
+
+### 1.1.1
+* Fix a bug where a cache entry that is got from UniversalDiscCache does not contain values such as ttl, softTtl
+* Moved project site from "github.com/naver/volley-extensions" to "github.com/naver/volley-extensions"
+
 ### 1.1.0
 * Added zoom related classes _(ZoomableNetworkImageView, ZoomInfo, ZoomableComponent, Zoomable,Restorable, and ...)_.
 * Added MultiLevelSingleTapZoomNetworkImageView, and TwoLevelDoubleTapZoomNetworkImageView.
