@@ -2,7 +2,7 @@
 
 ### 1.1.1
 * Fixed a bug where a cache entry that is got from UniversalDiscCache does not contain values such as ttl, softTtl
-* Moved project site from "github.com/naver/volley-extensions" to "github.com/naver/volley-extensions"
+* Moved project site from "github.com/nhnopensource/volley-extensions" to "github.com/naver/volley-extensions"
 
 ### 1.1.0
 * Added zoom related classes _(ZoomableNetworkImageView, ZoomInfo, ZoomableComponent, Zoomable,Restorable, and ...)_.
