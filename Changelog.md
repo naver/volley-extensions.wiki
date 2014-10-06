@@ -1,3 +1,12 @@
+# v2.0
+### 2.0.0
+ * Added [Volleyer](https://github.com/naver/volley-extensions/tree/master/volleyer) project.
+ * Separated requests, caches, views, and volleyer to each sub project.
+ * Updated jackson-databind from 2.2.1 to 2.2.2
+ * Changed license's owner from Naver business Corp. to Naver Corp.
+ * Changed scope of UniversalDiscCache from public to package.
+ * Forced to use PrefixFileNameGenerator wrapper internally for all of AUIL disc caches.
+
 # v1.0
 
 ### 1.1.1
