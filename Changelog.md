@@ -1,4 +1,7 @@
 # v2.0
+### 2.0.1
+ * Fix crash/OOM in DiskBasedCache ([original commit from aosp volley](https://android.googlesource.com/platform/frameworks/volley/+/5bd5325bd61414480091b262204f1a45d57c1884%5E%21/#F0)).
+
 ### 2.0.0
  * Added [Volleyer](https://github.com/naver/volley-extensions/tree/master/volleyer) project.
  * Separated requests, caches, views, and volleyer to each sub project.
